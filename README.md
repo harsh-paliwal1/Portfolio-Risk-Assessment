@@ -44,15 +44,6 @@ The project generates:
 
 ---
 
-## Screenshots
-Add screenshots of:
-- Portfolio return graphs
-- VaR distribution plots
-- Output cells from the notebook
-- Data visualization charts
-
----
-
 ## How to Run the Project
 
 1. Clone the repository
